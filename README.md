@@ -8,7 +8,7 @@ While personalized image generation has seen rapid advancement, the field still 
 
 ## ✨ Key Contributions
 ### 1. Systematic Analysis of Existing Metrics
-We conduct a deep dive into widely used ID and text-alignment metrics, identifying critical failure modes in personalized human image generation. We selected 13 identities from [VGGFACE2](https://www.robots.ox.ac.uk/~vgg/data/vgg_face2/):
+We conduct a deep dive into widely used ID and text-alignment metrics, identifying critical failure modes in evaluating personalized human image generation. We selected 13 identities from [VGGFACE2](https://www.robots.ox.ac.uk/~vgg/data/vgg_face2/):
 
 - Factor Sensitivity: Vulnerability to changes in pose, lighting, or background.
 - Semantic/Demographic Grouping: Group identities based on semantic/demographic biases rather than discriminate identities based on facial features. 
